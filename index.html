@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FirearmHub — a private, offline-first firearm register for South African owners</title>
+<meta name="description" content="FirearmHub is a private, offline-first firearm register and licensing helper for South African owners. Your firearms, licences and documents, encrypted on your phone.">
+<!-- Testers first: remove this line when the page goes public. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F7F4EC">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="images/hub-ring.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="FirearmHub home">
+      <img class="brand-mark" src="images/hub-ring.svg" width="36" height="36" alt="">
+      <span class="brand-name">Firearm<span class="brand-name-accent">Hub</span></span>
+    </a>
+    <a class="header-link" href="#download">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <img class="hero-mark" src="images/hub-ring.svg" width="88" height="88" alt="">
+      <h1 id="hero-title">FirearmHub</h1>
+      <p class="hero-lead">A private, offline-first firearm register and licensing helper for South African owners.</p>
+      <p class="hero-sub">Your firearms, licences and documents in one calm place &mdash; encrypted on your phone, and working with no signal at all.</p>
+      <p class="hero-cta"><a class="btn" href="#features">See what it does</a></p>
+      <!-- Dev-only status line: keep it until the tracker ships, then delete. -->
+      <p class="status-note">An early build. The register, documents and encryption are working today; the licensing tracker and renewal reminders are landing next.</p>
+    </div>
+  </section>
+
+  <section id="features" class="section" aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title">What it does</h2>
+      <p class="section-lead">Built around the paperwork an owner actually keeps: the register, the licence cards, and the dates that come around every few years.</p>
+
+      <ul class="features">
+        <li class="feature">
+          <h3>The register</h3>
+          <p>Every firearm in one list &mdash; make, model, calibre, serial numbers, where and when you acquired it, and how it is stored. Searchable in a few taps, sorted the way you want it.</p>
+        </li>
+        <li class="feature">
+          <h3>Documents where they belong</h3>
+          <p>Photograph licence cards, permits and paperwork and keep each copy with its firearm, so the right document is at hand when a DFO or a dealer asks for it.</p>
+        </li>
+        <li class="feature">
+          <h3>Expiry dates you can see</h3>
+          <p>Every licence has a date, and the app keeps them together so nothing creeps up on you. Renewal reminders are the next piece of work, built on those same dates.</p>
+        </li>
+        <li class="feature">
+          <h3>Licensing guidance and a tracker</h3>
+          <p>Plain-language steps for competency, licence and renewal applications &mdash; what happens next, who does it, and what to bring &mdash; plus a tracker for where each application stands.</p>
+        </li>
+        <li class="feature">
+          <h3>Encrypted on the phone</h3>
+          <p>The register lives in an encrypted database on your device, unlocked by your phone's own screen lock. The app's data is excluded from cloud backup, and screenshots are blocked.</p>
+        </li>
+        <li class="feature">
+          <h3>Offline first, sync if you want it</h3>
+          <p>It works in the veld with no signal, and on a phone with no account at all. If you would rather use a second device, you sign in and sync &mdash; that is your choice, not a requirement.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="privacy" class="section section-alt" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <h2 id="privacy-title">Your register stays yours</h2>
+      <p class="section-lead">A firearm register is a private record. FirearmHub is built so that it stays that way, by default.</p>
+
+      <ul class="plain-points">
+        <li>
+          <h3>Encrypted on the device</h3>
+          <p>Firearms, licences and documents sit in an encrypted database (SQLCipher). The key is generated once and kept in the phone's protected keystore &mdash; not in a file, not in a password we hold.</p>
+        </li>
+        <li>
+          <h3>Locked like the phone is locked</h3>
+          <p>The app opens with your screen lock or biometrics and locks again when it goes to the background. A phone with no screen lock is refused rather than quietly let in.</p>
+        </li>
+        <li>
+          <h3>Sync only when you choose it</h3>
+          <p>With no account, nothing leaves the phone. If you sign in to use a second device, your data syncs to your own account and nowhere else &mdash; and you can delete that account, and this phone's copy, whenever you like.</p>
+        </li>
+        <li>
+          <h3>No tracking, no advertising</h3>
+          <p>No analytics, no third-party trackers, no advertising identifiers. This page loads no external fonts, scripts or images either.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download" class="section" aria-labelledby="download-title">
+    <div class="wrap">
+      <h2 id="download-title">Download</h2>
+      <p class="section-lead">FirearmHub is an Android app, installed from a file rather than a store. Testers get the APK here.</p>
+
+      <div class="download-action" id="download-action">
+        <!-- Shown until the release switch below is flipped. -->
+        <span class="btn btn--disabled" aria-disabled="true">Coming soon &mdash; Android APK</span>
+        <p class="download-note">The first build is being signed. When it is ready this button
+          downloads <span class="mono">firearmhub.apk</span> from the latest release.</p>
+        <!-- The link the switch installs once released:
+             https://github.com/olckers/firearmhub-site/releases/latest/download/firearmhub.apk
+        -->
+      </div>
+
+      <div class="installing">
+        <h3>Installing an APK on Android</h3>
+        <ol class="steps">
+          <li>Download the file on the phone you want to use it on. It will land in your Downloads folder.</li>
+          <li>Open it. Android will ask whether you allow installs from this source &mdash; allow it for your browser or file manager, then install. You can switch that permission off again afterwards.</li>
+          <li>Check that you downloaded it from <strong>this page</strong>. The app is not on the Play Store, and nobody else should be sending you a copy.</li>
+          <li>Compare the file's SHA-256 with the one listed in the release notes. If it does not match, delete the file and download again.</li>
+        </ol>
+        <p class="installing-note">FirearmHub asks for no account to start. Sign-in is optional and only needed if you want to sync a second device.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section section-alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 id="about-title">Made for South African owners</h2>
+      <p>FirearmHub speaks the language of the Act rather than of an app store: licences, competency, the DFO, the safe. It is built for South African English first, and for a phone in one hand and a licence card in the other.</p>
+      <p>It is also deliberately plain. Plain language, plain screens, no scores or badges &mdash; a well-kept logbook, not a poster.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand"><img class="footer-mark" src="images/hub-ring.svg" width="28" height="28" alt=""> <span>Firearm<span class="brand-name-accent">Hub</span></span></p>
+    <p class="footer-disclaimer">General information about South African licensing, not legal advice.</p>
+    <!-- TODO(owner): replace the placeholder below with a real contact address before this page goes public. -->
+    <p class="footer-contact">Contact: <span class="mono">TODO &mdash; contact address to be added</span></p>
+    <p class="footer-meta"><a href="https://github.com/olckers/firearmhub-site/releases">Releases and release notes</a></p>
+  </div>
+</footer>
+
+<script>
+  /* ===================================================================
+     THE ONE CONSTANT TO FLIP WHEN THE FIRST APK IS RELEASED.
+     Set DOWNLOAD_RELEASED to true. That is all. Reverts to the
+     "Coming soon" button if the script does not run.
+     Checklist: docs/RELEASING.md
+     =================================================================== */
+  var DOWNLOAD_RELEASED = false;
+  var DOWNLOAD_URL = "https://github.com/olckers/firearmhub-site/releases/latest/download/firearmhub.apk";
+
+  if (DOWNLOAD_RELEASED) {
+    var action = document.getElementById("download-action");
+    if (action) {
+      var link = document.createElement("a");
+      link.className = "btn";
+      link.href = DOWNLOAD_URL;
+      link.setAttribute("download", "firearmhub.apk");
+      link.textContent = "Download for Android (APK)";
+      action.replaceChildren(link);
+    }
+  }
+</script>
+
+</body>
+</html>
