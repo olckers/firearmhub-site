@@ -82,5 +82,4 @@ Two places are involved:
 ## Before the page goes public
 
 - [ ] Remove `<meta name="robots" content="noindex">` from `index.html`.
-- [ ] Replace the `TODO` contact line in the footer with a real address.
 - [ ] Re-read the page for claims the app does not yet keep.
