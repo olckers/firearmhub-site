@@ -104,16 +104,20 @@
   <section id="download" class="section" aria-labelledby="download-title">
     <div class="wrap">
       <h2 id="download-title">Download</h2>
-      <p class="section-lead">FirearmHub is an Android app, installed from a file rather than a store. Testers get the APK here.</p>
+      <p class="section-lead">FirearmHub is an Android app, installed from a file rather than a store. Testers get the APK here &mdash; today that is an early debug preview build, not the signed release.</p>
 
       <div class="download-action" id="download-action">
         <!-- Shown until the release switch below is flipped. -->
-        <span class="btn btn--disabled" aria-disabled="true">Coming soon &mdash; Android APK</span>
-        <p class="download-note">The first build is being signed. When it is ready this button
+        <span class="btn btn--disabled" id="download-button" aria-disabled="true">Coming soon &mdash; Android APK</span>
+        <p class="download-note" id="download-note-coming">The first build is being signed. When it is ready this button
           downloads <span class="mono">firearmhub.apk</span> from the latest release.</p>
-        <!-- The link the switch installs once released:
-             https://github.com/olckers/firearmhub-site/releases/latest/download/firearmhub.apk
-        -->
+        <!-- Swapped in by the release switch below, together with the button. -->
+        <p class="download-note" id="download-note-preview" hidden><strong>Early debug preview build</strong>
+          (0.1.0-preview.1), for testing only &mdash; not the signed release. Everything that works offline runs on
+          any Android phone with no account: the register, your documents, the encryption and the app lock. Sync is
+          local/dev-only in this build, so do not rely on it and keep real data out of it for now. This preview is
+          signed with a debug key, so moving to the signed release later will mean uninstalling this preview and
+          installing the release cleanly &mdash; and uninstalling also removes the preview's data on that phone.</p>
       </div>
 
       <div class="installing">
@@ -124,7 +128,7 @@
           <li>Check that you downloaded it from <strong>this page</strong>. The app is not on the Play Store, and nobody else should be sending you a copy.</li>
           <li>Compare the file's SHA-256 with the one listed in the release notes. If it does not match, delete the file and download again.</li>
         </ol>
-        <p class="installing-note">FirearmHub asks for no account to start. Sign-in is optional and only needed if you want to sync a second device.</p>
+        <p class="installing-note">FirearmHub asks for no account to start. In this preview build, sign-in and sync are development-only, so leave them alone for now.</p>
       </div>
     </div>
   </section>
@@ -150,23 +154,33 @@
 
 <script>
   /* ===================================================================
-     THE ONE CONSTANT TO FLIP WHEN THE FIRST APK IS RELEASED.
-     Set DOWNLOAD_RELEASED to true. That is all. Reverts to the
+     THE ONE CONSTANT TO FLIP WHEN AN APK IS RELEASED.
+     Set DOWNLOAD_RELEASED to true. That is all: the "Coming soon" button
+     becomes the download link, and the note under it switches from
+     "being signed" to the preview/testing note. Reverts to the
      "Coming soon" button if the script does not run.
      Checklist: docs/RELEASING.md
      =================================================================== */
-  var DOWNLOAD_RELEASED = false;
+  var DOWNLOAD_RELEASED = true;
   var DOWNLOAD_URL = "https://github.com/olckers/firearmhub-site/releases/latest/download/firearmhub.apk";
 
   if (DOWNLOAD_RELEASED) {
-    var action = document.getElementById("download-action");
-    if (action) {
+    var button = document.getElementById("download-button");
+    if (button) {
       var link = document.createElement("a");
       link.className = "btn";
       link.href = DOWNLOAD_URL;
       link.setAttribute("download", "firearmhub.apk");
       link.textContent = "Download for Android (APK)";
-      action.replaceChildren(link);
+      button.replaceWith(link);
+    }
+    /* Swap the note only, so the copy under the button matches the build
+       that is actually published. Everything else on the page is untouched. */
+    var comingNote = document.getElementById("download-note-coming");
+    var previewNote = document.getElementById("download-note-preview");
+    if (comingNote && previewNote) {
+      comingNote.hidden = true;
+      previewNote.hidden = false;
     }
   }
 </script>
