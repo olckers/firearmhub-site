@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FirearmHub — a private, offline-first firearm register for South African owners</title>
-<meta name="description" content="FirearmHub is a private, offline-first firearm register and licensing helper for South African owners. Your firearms, licences and documents, encrypted on your phone.">
+<meta name="description" content="FirearmHub is a private, offline-first firearm register and licensing helper for South African owners: your firearms, licences, applications and documents, with quiet renewal reminders, encrypted on your phone.">
 <!-- Testers first: remove this line when the page goes public. -->
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F7F4EC">
@@ -36,15 +36,15 @@
       <p class="hero-lead">A private, offline-first firearm register and licensing helper for South African owners.</p>
       <p class="hero-sub">Your firearms, licences and documents in one calm place &mdash; encrypted on your phone, and working with no signal at all.</p>
       <p class="hero-cta"><a class="btn" href="#features">See what it does</a></p>
-      <!-- Dev-only status line: keep it until the tracker ships, then delete. -->
-      <p class="status-note">An early build. The register, documents and encryption are working today; the licensing tracker and renewal reminders are landing next.</p>
+      <!-- Preview status line: swap in the signed-release wording when it ships. -->
+      <p class="status-note">An early preview build &mdash; and it already works with no signal. The register, documents, renewal reminders, the licensing tracker and the glossary all run on the phone. Sign-in and sync are still development-only.</p>
     </div>
   </section>
 
   <section id="features" class="section" aria-labelledby="features-title">
     <div class="wrap">
       <h2 id="features-title">What it does</h2>
-      <p class="section-lead">Built around the paperwork an owner actually keeps: the register, the licence cards, and the dates that come around every few years.</p>
+      <p class="section-lead">Built around the paperwork an owner actually keeps: the register, the licence cards, the applications in progress, and the dates that come around every few years. All of it works with no signal.</p>
 
       <ul class="features">
         <li class="feature">
@@ -56,20 +56,28 @@
           <p>Photograph licence cards, permits and paperwork and keep each copy with its firearm, so the right document is at hand when a DFO or a dealer asks for it.</p>
         </li>
         <li class="feature">
-          <h3>Expiry dates you can see</h3>
-          <p>Every licence has a date, and the app keeps them together so nothing creeps up on you. Renewal reminders are the next piece of work, built on those same dates.</p>
+          <h3>Expiry dates, and a quiet reminder</h3>
+          <p>Every licence and competency certificate has its date, kept together so nothing creeps up on you. Before one expires, the phone itself gives you a quiet reminder &mdash; no server, no account, and the notification only says a renewal is coming.</p>
         </li>
         <li class="feature">
-          <h3>Licensing guidance and a tracker</h3>
-          <p>Plain-language steps for competency, licence and renewal applications &mdash; what happens next, who does it, and what to bring &mdash; plus a tracker for where each application stands.</p>
+          <h3>Licensing guidance and the tracker</h3>
+          <p>Plain-language steps for competency, licence and renewal applications &mdash; what happens next, who does it, and what to bring &mdash; and one tracker for every application: the steps you mark as you go, the updates and messages that come back, and the calls you made. Finished applications move to a Past applications list, with the date they were completed.</p>
+        </li>
+        <li class="feature">
+          <h3>My DFO, one tap away</h3>
+          <p>Your designated firearms officer's station sits on Home with its phone number, so you can call without hunting for it. Each call is written down as you dial, so the date and the station are already on the record when you come back.</p>
+        </li>
+        <li class="feature">
+          <h3>SAPS messages in one Inbox</h3>
+          <p>Share a message from SAPS into FirearmHub, or paste it. It waits in an Inbox until you confirm it, then its reference and status go onto the right application &mdash; nothing on your records changes until you tap.</p>
+        </li>
+        <li class="feature">
+          <h3>Learn, without a signal</h3>
+          <p>A short guide to what the Act asks of you and how to keep a firearm safe, plus a tappable glossary: every dotted-underlined term &mdash; Section 16, EDL, SAPS 271 &mdash; opens a plain explanation where you meet it. Settings has the same glossary to browse, and the whole thing ships inside the app.</p>
         </li>
         <li class="feature">
           <h3>Encrypted on the phone</h3>
-          <p>The register lives in an encrypted database on your device, unlocked by your phone's own screen lock. The app's data is excluded from cloud backup, and screenshots are blocked.</p>
-        </li>
-        <li class="feature">
-          <h3>Offline first, sync if you want it</h3>
-          <p>It works in the veld with no signal, and on a phone with no account at all. If you would rather use a second device, you sign in and sync &mdash; that is your choice, not a requirement.</p>
+          <p>The register lives in an encrypted database on your device, unlocked by your phone's own screen lock or biometrics. The app's data is excluded from cloud backup, screenshots are blocked, and none of it needs a signal or an account.</p>
         </li>
       </ul>
     </div>
@@ -87,7 +95,7 @@
         </li>
         <li>
           <h3>Locked like the phone is locked</h3>
-          <p>The app opens with your screen lock or biometrics and locks again when it goes to the background. A phone with no screen lock is refused rather than quietly let in.</p>
+          <p>The app opens with your screen lock or biometrics, and asks by itself &mdash; on a cold start, and again after two minutes in the background. A phone with no screen lock is refused rather than quietly let in.</p>
         </li>
         <li>
           <h3>Sync only when you choose it</h3>
@@ -114,7 +122,9 @@
         <!-- Swapped in by the release switch below, together with the button. -->
         <p class="download-note" id="download-note-preview" hidden><strong>Early debug preview build</strong>
           (0.1.0-preview.1), for testing only &mdash; not the signed release. Everything that works offline runs on
-          any Android phone with no account: the register, your documents, the encryption and the app lock. Sync is
+          any Android phone with no account: the register and its documents, renewal reminders, competency, licence
+          and renewal applications with their DFO call log, My DFO on Home, the SAPS-message Inbox, the Learn guide
+          and glossary in English and Afrikaans, and the encrypted database with the app lock. Sync is
           local/dev-only in this build, so do not rely on it and keep real data out of it for now. This preview is
           signed with a debug key, so moving to the signed release later will mean uninstalling this preview and
           installing the release cleanly &mdash; and uninstalling also removes the preview's data on that phone.</p>
@@ -136,7 +146,7 @@
   <section id="about" class="section section-alt" aria-labelledby="about-title">
     <div class="wrap">
       <h2 id="about-title">Made for South African owners</h2>
-      <p>FirearmHub speaks the language of the Act rather than of an app store: licences, competency, the DFO, the safe. It is built for South African English first, and for a phone in one hand and a licence card in the other.</p>
+      <p>FirearmHub speaks the language of the Act rather than of an app store: licences, competency, the DFO, the safe. It is built for South African owners in South African English and Afrikaans &mdash; the language can be switched in Settings, on the phone &mdash; and for a phone in one hand and a licence card in the other.</p>
       <p>It is also deliberately plain. Plain language, plain screens, no scores or badges &mdash; a well-kept logbook, not a poster.</p>
     </div>
   </section>
