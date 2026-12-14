@@ -121,16 +121,23 @@
           downloads <span class="mono">firearmhub.apk</span> from the latest release.</p>
         <!-- Swapped in by the release switch below, together with the button. -->
         <p class="download-note" id="download-note-preview" hidden><strong>Early debug preview build</strong>
-          (0.1.0-preview.5), for testing only &mdash; not the signed release. Everything that works offline runs on
+          (0.1.0-preview.6), for testing only &mdash; not the signed release. Everything that works offline runs on
           any Android phone with no account: the register and its documents, renewal reminders, competency, licence
           and renewal applications with their DFO call log, My DFO on Home, the SAPS-message Inbox, the Learn guide
           and glossary in English and Afrikaans, and the encrypted database with the app lock. This build also adds
-          a ballistics calculator with DOPE cards that works offline &mdash; a G1/G7 solver giving elevation and
-          windage holds in MRAD or MOA, metric by default with imperial and grain options, remembering your
-          settings, in English and Afrikaans (the ballistics module stays a paid feature), and signed association
-          rule packs: a signed NARFO pack replaces the unsigned placeholder, the app checks its signature and falls
-          back to the last good pack if that check fails, refreshes in the background, and the progress screen now
-          shows your assessment and RPL holdings. Sync is local/dev-only in this build, so do not
+          officer countersigning of activities between two phones, even in airplane mode: the owner shows a QR code
+          (or a text version), the officer scans or pastes it, reviews and signs, and sends a return code back that
+          the owner scans or pastes, with the signature checked on the phone against the officer's certificate and
+          the signed revocation list; submitted activities lock, with an amend path and a history the owner can
+          read. There is a range officer mode under Tools where an officer generates a key on the phone, applies to
+          the association and sees where their certificate stands; a fixed-layout A4 PDF pack for dedicated status
+          of the year (cover page, one section per activity, evidence index with the SHA-256 of each file) shared
+          through the share sheet; submissions, where the owner builds a pack for one association, status and year,
+          ticks a consent for that pack and sends it explicitly, the pack is stored with its hash and cannot be
+          changed afterwards, and the association's acknowledgement can be recorded; and motivations for a status
+          and year (such as travel, sickness or firearm repair) that go into the pack. A sent submission cannot be
+          deleted, while drafts still can. This build is larger than preview.5 (63.5 MB against 38.0 MB) because it
+          now includes the barcode scanner libraries. Sync is local/dev-only in this build, so do not
           rely on it and keep real data out of it for now. This preview is
           signed with a debug key, so moving to the signed release later will mean uninstalling this preview and
           installing the release cleanly &mdash; and uninstalling also removes the preview's data on that phone.</p>
