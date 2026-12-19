@@ -121,23 +121,21 @@
           downloads <span class="mono">firearmhub.apk</span> from the latest release.</p>
         <!-- Swapped in by the release switch below, together with the button. -->
         <p class="download-note" id="download-note-preview" hidden><strong>Early debug preview build</strong>
-          (0.1.0-preview.7), for testing only &mdash; not the signed release. Everything that works offline runs on
+          (0.1.0-preview.8), for testing only &mdash; not the signed release. Everything that works offline runs on
           any Android phone with no account: the register and its documents, renewal reminders, competency, licence
           and renewal applications with their DFO call log, My DFO on Home, the SAPS-message Inbox, the Learn guide
-          and glossary in English and Afrikaans, and the encrypted database with the app lock. This build is a
-          round of mobile UI polish: missing translations were added in English and Afrikaans, and hard-coded
-          English texts (the application "collected" panel, the QR code label, the sync device name suggestion and
-          the developer screen) are now translated; browser delete pop-ups are replaced by styled in-app
-          confirmations, with new confirmations where deletes had none (weather conditions, motivation removal,
-          waiting-to-send discards and the ballistics reset), and deleting an event now uses the shared delete-and-
-          undo flow. The application wizard keeps your answers through the "Change" detour to Profile and back,
-          remembers the association choice on this phone for the next visit, and clears the draft when you leave
-          any other way so no stale draft returns; on the sync conflict screen the checkbox now sits in the "other
-          device" column beside the value it takes; the submit and save buttons on event submission and motivation
-          screens use a readable text colour; Escape closes the top-most sheet and focus stays inside it and
-          returns where you were; editing an activity shows a loading line until it has loaded; a long export
-          shows a "Still preparing your export" panel with a "Check again" button instead of an endless spinner;
-          and the register list hides a filter button that did nothing. Sync is local/dev-only in this build, so do not
+          and glossary in English and Afrikaans, and the encrypted database with the app lock. This build adds an
+          Account section where you can sign out (keeping all your data on the phone) or erase this phone's data,
+          and create an account or reset your password; the SAPS designated firearms officer directory
+          (2026.12.2) with a searchable picker; and Developer Labs &mdash; in this debug build Home carries a
+          "Developer" tile that opens Labs, a list of the experimental features. Ballistics v1 brings saved
+          ballistic profiles, a trajectory chart, a field DOPE card with turret clicks and PDF export, "Use last
+          recorded conditions", and a vital-zone field with MPBR (maximum point-blank range) results on the screen
+          and on the card. Note that Ballistics is a paid module: its Home tile stays locked ("Coming soon")
+          unless the server has unlocked it, so in this debug build open the real calculator from Home &gt;
+          Developer &gt; Labs &gt; Ballistics. Shooting ranges arrive as a first phase: a read-only, bundled
+          directory of South African shooting ranges, opened from Tools &gt; Shooting ranges, with search and
+          province and town filters and a detail page. Sync is local/dev-only in this build, so do not
           rely on it and keep real data out of it for now. This preview is
           signed with a debug key, so moving to the signed release later will mean uninstalling this preview and
           installing the release cleanly &mdash; and uninstalling also removes the preview's data on that phone.</p>
