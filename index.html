@@ -121,21 +121,27 @@
           downloads <span class="mono">firearmhub.apk</span> from the latest release.</p>
         <!-- Swapped in by the release switch below, together with the button. -->
         <p class="download-note" id="download-note-preview" hidden><strong>Early debug preview build</strong>
-          (0.1.0-preview.8), for testing only &mdash; not the signed release. Everything that works offline runs on
+          (0.1.0-preview.9), for testing only &mdash; not the signed release. Everything that works offline runs on
           any Android phone with no account: the register and its documents, renewal reminders, competency, licence
           and renewal applications with their DFO call log, My DFO on Home, the SAPS-message Inbox, the Learn guide
-          and glossary in English and Afrikaans, and the encrypted database with the app lock. This build adds an
-          Account section where you can sign out (keeping all your data on the phone) or erase this phone's data,
-          and create an account or reset your password; the SAPS designated firearms officer directory
-          (2026.12.2) with a searchable picker; and Developer Labs &mdash; in this debug build Home carries a
-          "Developer" tile that opens Labs, a list of the experimental features. Ballistics v1 brings saved
-          ballistic profiles, a trajectory chart, a field DOPE card with turret clicks and PDF export, "Use last
-          recorded conditions", and a vital-zone field with MPBR (maximum point-blank range) results on the screen
-          and on the card. Note that Ballistics is a paid module: its Home tile stays locked ("Coming soon")
-          unless the server has unlocked it, so in this debug build open the real calculator from Home &gt;
-          Developer &gt; Labs &gt; Ballistics. Shooting ranges arrive as a first phase: a read-only, bundled
-          directory of South African shooting ranges, opened from Tools &gt; Shooting ranges, with search and
-          province and town filters and a detail page. Sync is local/dev-only in this build, so do not
+          and glossary in English and Afrikaans, and the encrypted database with the app lock. The earlier
+          additions are still included: the Account section (sign out keeping your data, erase this phone's data,
+          create account, reset password), the SAPS designated firearms officer directory (2026.12.2) with a
+          searchable picker, Developer Labs from the "Developer" tile on Home, Ballistics v1 (a paid module whose
+          Home tile stays locked unless the server has unlocked it; open it from Home &gt; Developer &gt; Labs
+          &gt; Ballistics), and the read-only bundled shooting ranges directory under Tools &gt; Shooting ranges.
+          This build adds Target scoring V1: in this debug build open it from Home &gt; Developer &gt; Labs &gt;
+          Target scoring and score a target on a clean card or a photo (camera or gallery, kept privately on the
+          phone and never uploaded) &mdash; drag the four corner handles to line up the card, then tap to mark
+          shots. It includes the ISSF 25 m pistol card plus scaled A4 and A3 practice cards, inward-gauging scores
+          with a boundary "check" flag, group statistics, and sessions saved on the phone in English and
+          Afrikaans. Note that Target scoring is a paid module: its Home tile stays locked unless the server has
+          unlocked it, and it is not a certified score. Screenshots are now allowed in this debug build so testers
+          can capture screens for feedback, while release builds keep screen protection on, and the phone database
+          moves to SQLite v18 (migrated automatically on first start). Behind the scenes this build also lands the
+          Reloading v1 core domain (still a placeholder in the app), the Ranges phase 2 server catalogue, claims,
+          community contributions and admin moderation, the opt-in cloud sync consent gate, and the Dev Control
+          Panel and bootstrap scripts. Sync is local/dev-only in this build, so do not
           rely on it and keep real data out of it for now. This preview is
           signed with a debug key, so moving to the signed release later will mean uninstalling this preview and
           installing the release cleanly &mdash; and uninstalling also removes the preview's data on that phone.</p>
