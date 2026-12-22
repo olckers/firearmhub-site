@@ -121,7 +121,7 @@
           downloads <span class="mono">firearmhub.apk</span> from the latest release.</p>
         <!-- Swapped in by the release switch below, together with the button. -->
         <p class="download-note" id="download-note-preview" hidden><strong>Early debug preview build</strong>
-          (0.1.0-preview.10), for testing only &mdash; not the signed release. Everything that works offline runs on
+          (0.1.0-preview.11), for testing only &mdash; not the signed release. Everything that works offline runs on
           any Android phone with no account: the register and its documents, renewal reminders, competency, licence
           and renewal applications with their DFO call log, My DFO on Home, the SAPS-message Inbox, the Learn guide
           and glossary in English and Afrikaans, and the encrypted database with the app lock. The earlier
@@ -130,23 +130,34 @@
           searchable picker, Developer Labs from the "Developer" tile on Home, Ballistics v1 (a paid module whose
           Home tile stays locked unless the server has unlocked it; open it from Home &gt; Developer &gt; Labs
           &gt; Ballistics), and the read-only bundled shooting ranges directory under Tools &gt; Shooting ranges.
-          The previous preview's additions are still included: Target scoring V1, opened in this debug build from Home &gt;
-          Developer &gt; Labs &gt; Target scoring, where you score a target on a clean card or a photo (camera or
-          gallery, kept privately on the phone and never uploaded) &mdash; the ISSF 25 m pistol card plus scaled
-          A4 and A3 practice cards, inward-gauging scores with a boundary "check" flag, group statistics, and
-          sessions saved on the phone in English and Afrikaans. Target scoring is a paid module: its Home tile
-          stays locked unless the server has unlocked it, and it is not a certified score. Screenshots are allowed
-          in this debug build so testers can capture screens for feedback, while release builds keep screen
-          protection on, and the phone database is SQLite v18 (migrated automatically on first start). This build
-          polishes the look of every screen so they match: one "Back to &lt;place&gt;" link (no more stacked back
-          links on Labs screens), a small green uppercase label above every screen title, and the same larger
-          title on every screen; buttons and form fields are at least 48 px tall for easier tapping outdoors or
-          with gloves; the primary Save/Continue button sits at the bottom of every form, full width; corners are
-          a consistent 8 px; status badges, cards and section headings use one style; and empty lists use one
-          shared message (My Firearms no longer shows two empty messages and two add buttons). The field DOPE card
-          in Ballistics now follows the day/sunlight/dark/night theme, and in this debug build Home &gt; Developer
-          &gt; Labs &gt; Components shows the shared components. Sync is local/dev-only in this build, so do not
-          rely on it and keep real data out of it for now. This preview is
+          This build replaces the Reloading placeholder with the real Reloading v1 module: load recipes with
+          immutable versions, a required source citation and a cost-per-round calculator; component stock lots with
+          low-stock badges; brass lifecycle tracking (firings, annealing, trimming, retiring, and your own limits);
+          loading batches with a preview before confirming and one-tap undo; and chronograph sessions entered by
+          hand or imported from a CSV, with statistics. It stores only your own loads, shows a safety warning on
+          every load screen, and never suggests or generates a charge. Reloading is a paid module, so its Home tile
+          stays locked unless the server has unlocked it &mdash; in this debug build open it from Home &gt;
+          Developer &gt; Labs &gt; Reloading. Settings &gt; Cloud sync now opens an opt-in consent screen: sync is
+          off by default, with a master "Sync to my account" switch and per-category toggles (firearms, licences,
+          applications, events, ranges, documents, ballistics, profile) that stay off until you turn them on and
+          save; turning the master off asks you to confirm and revokes every category, and local records stay on
+          the phone. The screen says plainly that synced data is readable by the FirearmHub server and that there
+          is no end-to-end encryption in v1. The phone database moves to SQLite v19 (migrated automatically on
+          first start, keeping existing data). The previous preview's additions are still included: the look of
+          every screen is polished so they match &mdash; one "Back to &lt;place&gt;" link (no more stacked back
+          links on Labs screens), a small green uppercase label above every screen title, the same larger title on
+          every screen, buttons and form fields at least 48 px tall, the primary Save/Continue button at the
+          bottom of every form at full width, consistent 8 px corners, one shared empty-state message, the
+          Ballistics field DOPE card following the day/sunlight/dark/night theme, and the shared components
+          gallery under Home &gt; Developer &gt; Labs &gt; Components in this debug build. Target scoring V1 is
+          still included, opened in this debug build from Home &gt; Developer &gt; Labs &gt; Target scoring,
+          where you score a target on a clean card or a photo (camera or gallery, kept privately on the phone and
+          never uploaded) &mdash; the ISSF 25 m pistol card plus scaled A4 and A3 practice cards, inward-gauging
+          scores with a boundary "check" flag, group statistics, and sessions saved on the phone in English and
+          Afrikaans. Target scoring is a paid module: its Home tile stays locked unless the server has unlocked
+          it, and it is not a certified score. Screenshots are allowed in this debug build so testers can capture
+          screens for feedback, while release builds keep screen protection on. Sync is local/dev-only in this
+          build, so do not rely on it and keep real data out of it for now. This preview is
           signed with a debug key, so moving to the signed release later will mean uninstalling this preview and
           installing the release cleanly &mdash; and uninstalling also removes the preview's data on that phone.</p>
       </div>
